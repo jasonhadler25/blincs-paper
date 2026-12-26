@@ -1,3 +1,6 @@
+> **WARNING — DEPRECATED: stand by for new revision.**
+> These proofs cover a superseded revision of BLINCS and are being replaced by the new revision.
+
 # Lean 4 and HOL Light Proofs
 
 Machine-checked formalizations for results **M1–M32** of [`BLINCS_SECURITY_REDUCTION.pdf`](../BLINCS_SECURITY_REDUCTION.pdf) (see *Dual Formal Verification* and *Verification Scope and Trust Boundary* there for theorem statements, audit counts, and verification scope).

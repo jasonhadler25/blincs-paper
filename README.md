@@ -1,3 +1,6 @@
+> **WARNING — DEPRECATED: stand by for new revision.**
+> The documents, specification, and test vectors currently published on this branch describe a superseded revision of BLINCS and are being replaced by the new revision. Do not deploy or build against this revision.
+
 # BLINCS
 
 *Zooko Wilcox (Shielded Labs) with extensive use of AI*
