@@ -1,5 +1,5 @@
 > **WARNING — DEPRECATED: stand by for new revision.**
-> These proofs cover a superseded revision of BLINCS and are being replaced by the new revision.
+> These proofs cover a superseded revision of BLINCS and are being replaced by the new revision (**Option 3 + Design X**; see [servil-software-factory/blincs-paper#162](https://github.com/servil-software-factory/blincs-paper/issues/162), starting at the [Option 3 decision update](https://github.com/servil-software-factory/blincs-paper/issues/162#issuecomment-8016152182) and [Design X lock](https://github.com/servil-software-factory/blincs-paper/issues/162#issuecomment-8018365011)).
 
 # Lean 4 and HOL Light Proofs
 
