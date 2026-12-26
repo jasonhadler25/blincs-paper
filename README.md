@@ -1,5 +1,5 @@
 > **WARNING — DEPRECATED: stand by for new revision.**
-> The documents, specification, and test vectors currently published on this branch describe a superseded revision of BLINCS and are being replaced by the new revision. Do not deploy or build against this revision.
+> The documents, specification, and test vectors currently published on this branch describe a superseded revision of BLINCS and are being replaced by the new revision (**Option 3 + Design X**; see [servil-software-factory/blincs-paper#162](https://github.com/servil-software-factory/blincs-paper/issues/162), starting at the [Option 3 decision update](https://github.com/servil-software-factory/blincs-paper/issues/162#issuecomment-8016152182) and [Design X lock](https://github.com/servil-software-factory/blincs-paper/issues/162#issuecomment-8018365011)). Do not deploy or build against this revision.
 
 # BLINCS
 
