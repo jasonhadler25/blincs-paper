@@ -151,11 +151,28 @@
   \renewcommand{\headrulewidth}{0pt}
 }
 
+% --- Deprecation Banner (top of page 1 for superseded main-branch PDFs) ---
+\newtcolorbox{blincsdepbanner}{
+  enhanced,
+  colback=yellow!15!white,
+  colframe=dangercolor,
+  boxrule=1.2pt,
+  arc=2pt,
+  left=8pt,right=8pt,top=5pt,bottom=5pt,
+  before skip=0pt,after skip=8pt,
+  fontupper=\sffamily\footnotesize\color{ink}\raggedright
+}
+
 % --- Unified Title Block with Shielded Labs Logo ---
 % \blincstitle{Main Title}{Subtitle / Suite line}{Metadata line}
 \newcommand{\blincstitle}[3]{%
   \suppressfloats[t]%
   \thispagestyle{firstpage}%
+  \begin{blincsdepbanner}
+    \textbf{\color{dangercolor}WARNING --- DEPRECATED: stand by for new revision.}\enspace
+    This document (including \href{https://github.com/servil-software-factory/blincs-paper/blob/main/BLINCS_SPEC.pdf}{\texttt{BLINCS\_SPEC.pdf}} on \texttt{blincs-paper} \texttt{main}) describes a superseded revision of BLINCS (48\,B verifying keys / 6,656\,B signatures). Do not deploy or build against it.
+    The current definition of BLINCS (Option~3 + Design~X) is in \href{https://github.com/servil-software-factory/blincs-paper/issues/162}{\texttt{servil-software-factory/blincs-paper\#162}} (starting at the \href{https://github.com/servil-software-factory/blincs-paper/issues/162\#issuecomment-8016152182}{Option~3 update} and \href{https://github.com/servil-software-factory/blincs-paper/issues/162\#issuecomment-8018365011}{Design~X lock}).
+  \end{blincsdepbanner}%
   \noindent{\color{accent}\rule{\textwidth}{2pt}}\par
   \vspace{8pt}%
   \noindent
